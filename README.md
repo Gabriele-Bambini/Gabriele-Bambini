@@ -11,8 +11,7 @@
 
 * 💼 **Roles & Affiliations:**
   * Graph Neural Networks Specialist @ **Pharmanautix** (Dec 2026 – present)
-  * Research Intern @ **Bocconi University & Francesca Buffa Lab, IFOM ETS** (Supervisor: Prof. Andrea Tangherloni)
-  * Former Visiting Student @ **University of Cambridge, Computer Laboratory** (Supervisor: Prof. Pietro Liò, Jun – Jul 2026)
+  * Research Intern @ **Bocconi University** (Supervisor: Prof. Andrea Tangherloni)
 
 * 🧠 **Focus:** Graph & Temporal Neural Networks, Gene Regulatory Networks, Single-Cell Foundation Models, Entropic Optimal Transport, ML for Drug Discovery
 
@@ -23,10 +22,10 @@
 * 💊 **Graph Neural Networks for Drug Discovery — Pharmanautix**
   Developing convolutional and multilevel neural architectures for edge prediction on biological and molecular graphs, and designing GRN models to predict cellular perturbation responses and prioritize candidate drug targets.
 
-* 🔬 **Single-Cell Foundation Models & Temporal GRNs — Bocconi & IFOM (Buffa Lab)**
+* 🔬 **Single-Cell Foundation Models & Temporal GRNs — Bocconi University**
   Building a multi-teacher knowledge distillation framework (scGPT, Geneformer, UCE, scVI → DECODE-RNA), implementing temporal GNNs to model GRN rewiring and TF activity from scRNA-seq time series, and developing GRNBench v2.
 
-* 🧬 **Optimal Transport for Cell-State Dynamics — Cambridge Visit Follow-up**
+* 🧬 **Optimal Transport for Cell-State Dynamics**
   Modeling developmental cell-state transitions with entropic optimal transport (higher clonal enrichment than kNN across all 9 preregistered LARRY cytokine transitions at matched coupling spread) and soft OT trajectory inference on paired single-cell & spatial transcriptomics in multiple sclerosis.
 
 * 🧪 **Rare-Disease Variant Pathogenicity — Project Leader @ BSML**
