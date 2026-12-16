@@ -1,72 +1,36 @@
-# Hi, I'm Gabriele 👋
+# Gabriele Bambini
 
-## 🚀 About Me
+Machine learning and computational biology researcher based in Milan. Currently an MSc student in Data Analytics and AI for Health Sciences (Bocconi University & Humanitas University), Postgraduate Master student in Genomic Data Science (University of Pavia), Graph Neural Networks Specialist at Pharmanautix, and Research Intern at the CompBio Lab, Bocconi University (supervised by Prof. Andrea Tangherloni).
 
-* 🎓 **Education:**
-  * MSc in Data Analytics & AI for Health Sciences @ Bocconi University & Humanitas University (2025 – present)
-  * Advanced Postgraduate Master in Genomic Data Science @ University of Pavia (2026 – present)
-  * MSc in Biomedical Sciences @ University of Insubria (110/110 *cum laude* & honorable mention)
-  * MSc in Sport Sciences & Techniques @ University of Pavia (110/110 *cum laude* & honorable mention)
-  * BSc in Mobility & Sports Science @ University of Perugia (110/110 *cum laude* & honorable mention)
+My work focuses on gene regulatory network inference and rewiring, single-cell representation learning, optimal transport for cellular dynamics, and leakage-controlled benchmarking in genomics.
 
-* 💼 **Roles & Affiliations:**
-  * Graph Neural Networks Specialist @ **Pharmanautix** (Dec 2026 – present)
-  * Research Intern @ **Bocconi University** (Supervisor: Prof. Andrea Tangherloni)
+### Selected Research & Software
 
-* 🧠 **Focus:** Graph & Temporal Neural Networks, Gene Regulatory Networks, Single-Cell Foundation Models, Entropic Optimal Transport, ML for Drug Discovery
+- **[GRNBench](https://github.com/grnbench/grnbench-code)** ([Zenodo preprint](https://doi.org/10.5281/zenodo.24981689))  
+  Reproducible pipeline for scRNA-seq preprocessing, quality control, and held-out evaluation of 29 gene regulatory network inference methods. Developing v2.
 
-* 🌍 **Location:** Milan, Italy
+- **[SIREN](https://github.com/Gabriele-Bambini/siren)**  
+  Leakage-safe benchmark and calibrated reference class (gradient boosting with split-conformal intervals) for CRISPRi enhancer-gene prediction on K562, documenting cross-context transfer collapse and a pre-registered negative result on Enformer in-silico mutagenesis counterfactuals.
 
-## 💡 What I'm Working On
+- **[Rare Disease Variants](https://github.com/Gabriele-Bambini/Rare_Disease_Variants)** *(ongoing, BSML)*  
+  Leading a five-member team evaluating missense-variant pathogenicity predictors on ClinVar rare-disease genes under strict gene-held-out splits to quantify performance inflation from label circularity.
 
-* 💊 **Graph Neural Networks for Drug Discovery — Pharmanautix**
-  Developing convolutional and multilevel neural architectures for edge prediction on biological and molecular graphs, and designing GRN models to predict cellular perturbation responses and prioritize candidate drug targets.
+- **Single-cell foundation model distillation & temporal GRNs** *(ongoing, CompBio Lab, Bocconi)*  
+  Multi-teacher knowledge distillation (scGPT, Geneformer, UCE, scVI into DECODE-RNA) and temporal graph neural architectures for modeling GRN rewiring and transcription factor activity from developmental scRNA-seq time series.
 
-* 🔬 **Single-Cell Foundation Models & Temporal GRNs — Bocconi University**
-  Building a multi-teacher knowledge distillation framework (scGPT, Geneformer, UCE, scVI → DECODE-RNA), implementing temporal GNNs to model GRN rewiring and TF activity from scRNA-seq time series, and developing GRNBench v2.
+- **Entropic optimal transport for cell-state dynamics** *(ongoing)*  
+  Entropic optimal transport for developmental transitions (higher clonal enrichment than kNN across 9/9 preregistered LARRY cytokine transitions at matched coupling spread) and soft OT trajectory inference on paired single-cell and spatial transcriptomics.
 
-* 🧬 **Optimal Transport for Cell-State Dynamics**
-  Modeling developmental cell-state transitions with entropic optimal transport (higher clonal enrichment than kNN across all 9 preregistered LARRY cytokine transitions at matched coupling spread) and soft OT trajectory inference on paired single-cell & spatial transcriptomics in multiple sclerosis.
+- **Graph learning for drug discovery** *(Pharmanautix)*  
+  Convolutional and multilevel graph neural architectures for edge prediction on biological and molecular graphs, and perturbation-response GRN modeling for target prioritization.
 
-* 🧪 **Rare-Disease Variant Pathogenicity — Project Leader @ BSML**
-  Leading a five-member team at Bocconi Students for Machine Learning benchmarking missense-variant pathogenicity predictors on ClinVar rare-disease genes under gene-held-out splits to quantify performance inflation from label circularity.
+### Preprints
 
-## 📄 Preprints & Publications
+- Bambini, G., De Santis, L., Mascaro, L., Ragni, A., & Tangherloni, A. (2026). *GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq.* Zenodo. [10.5281/zenodo.24981689](https://doi.org/10.5281/zenodo.24981689)
 
-* Bambini, G., De Santis, L., Mascaro, L., Ragni, A., & Tangherloni, A. (2026). *GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq.* Zenodo. [doi:10.5281/zenodo.24981689](https://doi.org/10.5281/zenodo.24981689)
+### Background & Tools
 
-## 🛠️ Tech Stack
+- **Education:** MSc Data Analytics & AI for Health Sciences (Bocconi & Humanitas, 2025–present); Postgraduate Master in Genomic Data Science (University of Pavia, 2026–present); MSc Biomedical Sciences (University of Insubria, 110/110 *cum laude*).
+- **Tools:** Python, PyTorch, PyTorch Geometric, PyTorch Lightning, Scanpy/AnnData, scikit-learn, Pyro, R, Bash, HPC.
 
-* **Languages & Workflow**
-  Python · R · Bash · Git · GitHub · HPC
-
-* **Machine Learning & Graphs**
-  PyTorch · PyTorch Lightning · PyTorch Geometric · Scikit-learn · Pyro · Gensim · spaCy
-
-* **Single-Cell & Bioinformatics**
-  Scanpy · AnnData · McClintock · PoPoolationTE2 · ImageJ
-
-* **Data Analysis & Visualization**
-  NumPy · Pandas · Matplotlib · Seaborn
-
-## 📂 Featured Projects
-
-| Project | Brief | Stack |
-| --- | --- | --- |
-| [GRNBench](https://github.com/grnbench/grnbench-code) | Reproducible pipeline for scRNA-seq preprocessing, quality control, and held-out benchmarking of 29 gene regulatory network inference methods ([Zenodo Preprint](https://doi.org/10.5281/zenodo.24981689)) | Python · Scanpy · scRNA-seq · GRNs · Benchmarking |
-| [SIREN](https://github.com/Gabriele-Bambini/siren) | Leakage-safe benchmark and calibrated reference class for CRISPRi enhancer–gene prediction, quantifying cross-context transfer collapse and Enformer ISD counterfactuals | Python · Conformal Prediction · CRISPRi · Functional Genomics |
-| [Rare Disease Variants](https://github.com/Gabriele-Bambini/Rare_Disease_Variants) | Gene-held-out benchmark of missense-variant pathogenicity predictors on ClinVar rare-disease genes to quantify label circularity (BSML project, ongoing) | Python · ClinVar · Variant Effect Prediction · ML |
-
-## 🤝 Connect with Me
-
-<p>
-  <a href="mailto:02gabrielebambini@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/gabriele-bambini-3a722a296">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://orcid.org/0009-0006-1929-0716">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
-  </a>
-</p>
+[ORCID](https://orcid.org/0009-0006-1929-0716) · [LinkedIn](https://www.linkedin.com/in/gabriele-bambini-3a722a296) · [02gabrielebambini@gmail.com](mailto:02gabrielebambini@gmail.com)
